@@ -1,7 +1,7 @@
-AddTxt 1.0.1 joins TorusApps.com.
+AddTxt 1.0.5.
 
-- More apps, updates, the website and privacy links now open torusapps.com.
-- The update check reads the signed TorusApps catalogue and opens AddTxt's page; nothing downloads inside the app.
-- A new opening screen, and About shows the developer and hello@torusapps.com.
+- A new app icon.
+- More room for your picture. The font picker is now a single scrolling row of preview cards; search, filters, weight, italic and font import open from Search & filters.
+- The app's own version number and update check now match this release.
 
-Installs over 1.0 and keeps your projects. Android 11 or later.
+Installs over the earlier version and keeps everything.
