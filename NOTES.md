@@ -1,6 +1,7 @@
-AddTxt 1.0.7.
+AddTxt 1.0.8.
 
-- AddTxt now shows as installed in the Torus Apps app, and gets its updates there.
-- Includes everything in 1.0.6: dragging small text, stickers, shapes and photos moves them instead of resizing them, and dragging inside a small crop box moves it.
+- The background tools are now always in view under Add text: Replace, Effects, Adjust, Crop, Resize, Flip/Rotate and Cut out. Before, they sat at the far end of a sideways row and looked missing.
+- Add layer (Photo, Shape, Sticker, Draw, Key) and Background each have their own labelled block, with no sideways scrolling.
+- With a colour background the photo tools stay in view, greyed, and tell you to tap Replace to choose a photo.
 
 Installs over the earlier version and keeps everything.
