@@ -1,7 +1,9 @@
-AddTxt 1.0.8.
+AddTxt 1.0.9
 
-- The background tools are now always in view under Add text: Replace, Effects, Adjust, Crop, Resize, Flip/Rotate and Cut out. Before, they sat at the far end of a sideways row and looked missing.
-- Add layer (Photo, Shape, Sticker, Draw, Key) and Background each have their own labelled block, with no sideways scrolling.
-- With a colour background the photo tools stay in view, greyed, and tell you to tap Replace to choose a photo.
+- Now in eleven languages: English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese.
+- English is the default. Pick another in Settings > Language, or choose Automatic to follow your phone.
+- Your projects, fonts and brand kits stay exactly as they were.
 
 Installs over the earlier version and keeps everything.
+
+Details and downloads: https://torusapps.com/addtxt/
