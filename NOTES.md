@@ -1,9 +1,8 @@
-AddTxt 1.0.9
+AddTxt 1.0.10
 
-- Now in eleven languages: English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese.
-- English is the default. Pick another in Settings > Language, or choose Automatic to follow your phone.
-- Your projects, fonts and brand kits stay exactly as they were.
+- The save status at the top of the editor is no longer cut off. This showed in German and several other languages, and in English on narrower phones.
+- If a save ever fails, the whole message now shows.
 
-Installs over the earlier version and keeps everything.
+Nothing else has changed. Installs over the earlier version and keeps everything.
 
 Details and downloads: https://torusapps.com/addtxt/
